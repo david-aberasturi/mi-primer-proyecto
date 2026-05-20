@@ -15,4 +15,4 @@ Aqui podrás practicar el flujo de trabajo con ramas y pull requests.
 
 ## Contribuir
 
-Las contribuciones son bievenidas. Por favor abre un issue antes de enviar cambios importantes.
+Las contribuciones son bienvenidas. Por favor abre un issue antes de enviar cambios importantes.
